@@ -1,0 +1,4 @@
+services:
+  zju-os-code:
+    image: git.zju.edu.cn:5050/zju-cs-lab/tool/sys:latest
+    pull_policy: never
